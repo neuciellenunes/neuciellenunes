@@ -244,26 +244,32 @@ Senioridade
 
 ---
 
-## 📊 Perfil em evolução
+## 📊 Evolução no GitHub
 
 <div align="center">
 
+🌱 Perfil dedicado a estudos, prática e evolução em desenvolvimento Front-end.
+
+<br/><br/>
+
 <img
-  src="https://img.shields.io/github/followers/neuciellequadros?style=for-the-badge&logo=github&label=Seguidores&color=E879F9"
-  alt="Seguidores no GitHub"
+  src="https://img.shields.io/badge/FOCO-Front--end-E879F9?style=for-the-badge&logo=react&logoColor=white"
+  alt="Foco em Front-end"
 />
 
 <img
-  src="https://img.shields.io/github/stars/neuciellequadros?affiliations=OWNER&style=for-the-badge&logo=github&label=Estrelas&color=E879F9"
-  alt="Estrelas recebidas"
+  src="https://img.shields.io/badge/ESTUDANDO-React%20%7C%20Next.js-E879F9?style=for-the-badge&logo=nextdotjs&logoColor=white"
+  alt="Estudando React e Next.js"
 />
 
 <img
-  src="https://komarev.com/ghpvc/?username=neuciellequadros&style=for-the-badge&color=E879F9&label=VISITAS+AO+PERFIL"
-  alt="Visualizações do perfil"
+  src="https://img.shields.io/badge/OBJETIVO-Senioridade-E879F9?style=for-the-badge&logo=github&logoColor=white"
+  alt="Objetivo de senioridade"
 />
 
 </div>
+
+---
 
 ---
 
